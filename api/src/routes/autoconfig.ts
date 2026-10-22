@@ -1,22 +1,22 @@
 import { Hono } from 'hono';
 import {
-  generateThunderbirdAutoconfigXml,
+  generateIspdbAutoconfigXml,
   generateOutlookAutodiscoverXml,
   generateAppleMobileConfig
 } from '../modules/protocols/autoconfig';
 
 export const autoconfigRouter = new Hono();
 
-// Mozilla Thunderbird Auto-configuration XML endpoint
+// Standard ISPDB Auto-configuration XML endpoint
 autoconfigRouter.get('/.well-known/autoconfig/mail/config-v1.1.xml', (c) => {
   const domain = c.req.query('domain') || c.req.header('host')?.split(':')[0] || 'mailops.me';
-  const xml = generateThunderbirdAutoconfigXml({ domain });
+  const xml = generateIspdbAutoconfigXml({ domain });
   return c.text(xml, 200, { 'Content-Type': 'application/xml; charset=utf-8' });
 });
 
 autoconfigRouter.get('/mail/config-v1.1.xml', (c) => {
   const domain = c.req.query('domain') || c.req.header('host')?.split(':')[0] || 'mailops.me';
-  const xml = generateThunderbirdAutoconfigXml({ domain });
+  const xml = generateIspdbAutoconfigXml({ domain });
   return c.text(xml, 200, { 'Content-Type': 'application/xml; charset=utf-8' });
 });
 

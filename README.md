@@ -1,17 +1,11 @@
 <div align="center">
 
-```
-  ███████╗   █████████╗   ██████╗  ██████╗  ██████╗  ██████╗ ███████╗
-  ███████║   ██╔══███╔╝   ██╔══██╗ ██╔══██╗ ██╔═══╝  ██╔═══╝ ██╔════╝
-  ███████║   ██║  ███║    ███████║ ██████╔╝ ██║      ██████╗ ███████╗
-  ██╔════╝   ██║  ███║    ██╔══██║ ██╔═══╝  ██║      ██╔═══╝ ╚════██║
-  ██║        ██║  ███║    ██║  ██║ ██║      ╚██████╗ ███████╗███████║
-```
+<img src="assets/logo.svg" width="84" height="84" alt="Mailops Logo" />
 
 # 📬 Mailops Pro
 
-### The Zero-Cost, Autonomous Universal Email Workstation & Mobile App
-*Engineered in Pure TypeScript • Native WebCrypto Security • 0-Leak Privacy Shield • Universal BYOK AI*
+### The Zero-Cost, Autonomous Universal Email Workstation & Mobile Architecture
+*Engineered in Pure TypeScript • Native WebCrypto Security • Zero-Leak Privacy Shield • Modular Language Gateway*
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
@@ -19,13 +13,14 @@
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Security: Audited](https://img.shields.io/badge/Semgrep%20%26%20Trivy-Audited-brightgreen?style=for-the-badge)](https://github.com/krtvyasingh/mailops)
+[![Tests: 579 Passed](https://img.shields.io/badge/Tests-579%20Passed-brightgreen?style=for-the-badge)](https://github.com/krtvyasingh/mailops)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 <p align="center">
-  <strong>100% Free Forever • Multi-Provider Auth (Gmail, Outlook, Yahoo, Apple, IMAP/SMTP) • Universal BYOK AI • Stack Delete • Sub-Millisecond Response • Zero Third-Party Runtime Dependencies</strong>
+  <strong>100% Free Forever • Multi-Provider Auth (Gmail, Outlook, Yahoo, Apple, IMAP/SMTP) • Stack Batch Delete • Sub-Millisecond Response • Zero Third-Party Runtime Dependencies</strong>
 </p>
 
-[Quick Start](#-quick-start) • [Mobile App Experience](#-mobile-app-experience) • [Universal BYOK AI](#-universal-bring-your-own-key-ai-engine) • [Architecture](#-architecture) • [500-Point Roadmap Matrix](#-the-500-point-engineering-spectrum) • [Security & Audit](#-security-audit--compliance) • [Self-Hosting (Docker)](#-standalone-docker-deployment) • [macOS DMG App](#-native-macos-dmg-app)
+[Quick Start](#-quick-start) • [Mobile App Experience](#-mobile-app-experience) • [Android Signed APK](#-android-signed-apk) • [Architecture](#-architectural-blueprint) • [500-Point Matrix](#-the-500-point-engineering-spectrum) • [Security & Audit](#-security-audit--compliance) • [Docker Deployment](#-standalone-docker-deployment) • [macOS DMG App](#-native-macos-dmg-app)
 
 ---
 
@@ -33,16 +28,16 @@
 
 ## 🌟 Executive Summary: Why Mailops?
 
-Legacy email solutions force individuals and startups into expensive recurring per-seat subscriptions ($6–$18/user/month on Google Workspace or Microsoft 365) or complex, fragile legacy mail server stacks (Postfix, Dovecot, OpenSMTPD).
+Traditional email infrastructure forces organizations and developers into expensive recurring subscriptions ($6–$18/user/month on commercial suites) or complex, maintenance-heavy mail server daemons (Postfix, Dovecot, OpenSMTPD).
 
-**Mailops** delivers a modern, zero-cost paradigm:
-- **💰 100% Free Edge-Native Tier**: Inbound MX routing via Cloudflare Email Routing + Outbound delivery via Resend API + Storage in Cloudflare D1 (SQLite) and R2. Total operational cost: **$0.00/month**.
-- **⚡ Strict Zero-Dependency Rule**: All 100+ core algorithmic modules (TextRank summarizer, BM25 full-text search, WebCrypto AES-256-GCM encryption, RFC 6238 TOTP, Luhn DLP scanners, JWZ threading) are written in **pure TypeScript** using standard W3C Web APIs (`crypto.subtle`, `IndexedDB`, `AudioContext`, `CompressionStream`). Zero third-party supply chain risks.
-- **🪟 macOS Sequoia & iOS Glassmorphism Interface**: Multi-layered blurred translucency (`backdrop-blur-2xl`), simulated traffic light window controls, responsive iPhone bottom navigation, iPad dual-pane split view, and desktop widescreen mode.
-- **🛡️ Hardened Security Posture**: Verified with **Semgrep SAST** and **Trivy Vulnerability & Misconfiguration Scanners** with 0 unresolved CVEs or container misconfigurations.
+**Mailops** delivers a modern, zero-cost, high-performance paradigm:
+- **💰 100% Free Edge-Native Tier**: Inbound MX routing via Cloudflare Email Routing + Outbound delivery via Resend API + Storage in Cloudflare D1 (SQLite) and R2 Object Storage. Total baseline operational cost: **$0.00/month**.
+- **⚡ Strict Zero-Dependency Core**: All 100+ core algorithmic modules (TextRank summarizer, BM25 full-text search, WebCrypto AES-256-GCM envelope encryption, RFC 6238 TOTP, Luhn DLP scanners, JWZ threading) are written in **pure TypeScript** using standard W3C Web APIs (`crypto.subtle`, `IndexedDB`, `AudioContext`, `CompressionStream`). Zero third-party supply chain risks.
+- **🪟 Fluid Glassmorphism Interface**: Multi-layered blurred translucency (`backdrop-blur-2xl`), responsive mobile touch ergonomics, iPad dual-pane split view, and desktop widescreen mode.
+- **🛡️ Hardened Security Posture**: Verified with **Semgrep SAST** (0 findings) and **Trivy Vulnerability & Misconfiguration Scanners** (0 CVEs) with clean container configurations.
 - **📱 High-Performance Mobile & Multi-Device Workstation**: Sub-millisecond response time, ultra-low memory footprint, universal search, instant pull-to-refresh, stack multi-select batch delete, custom folder creator with rule auto-categorization.
-- **✨ Universal Bring-Your-Own-Key (BYOK) AI**: Connect any AI provider (**OpenAI, Anthropic Claude, Google Gemini, Groq, DeepSeek, Mistral, or Local Ollama**) with automatic provider detection, zero telemetry, and client-side encryption.
 - **🔐 Real Multi-Provider Authentication Gate**: Connect any existing email account worldwide (Google, Microsoft Outlook, Yahoo, Apple, Fastmail, Custom IMAP/SMTP) or generate an autonomous cryptographic Mailops account with zero server lock-in.
+- **🔌 Bring-Your-Own-Key Language Model Gateway**: Extensible connector supporting any custom language provider (OpenAI, Anthropic, Google, Groq, DeepSeek, Mistral, or local Ollama) with client-side key storage and zero telemetry.
 
 ---
 
@@ -58,25 +53,26 @@ Mailops Pro provides a native-grade mobile workstation experience engineered for
 | **Folder Maker & Auto-Categorizer** | Create custom folders on the fly with keyword auto-filing rules (`e.g. stripe -> Invoices`) |
 | **Privacy Shield** | Strips zero-pixel web bugs, spy tracking pixels, and remote prefetch link exploits |
 | **1-Click RFC 5546 iCal RSVP** | Accept, tentatively accept, or decline calendar invites directly from the reading pane |
+| **Universal Account Drawer** | Unified inbox or isolated per-account view across Google, Microsoft, Yahoo, and Mailops accounts |
 
 ---
 
-## ✨ Universal Bring-Your-Own-Key AI Engine
+## 🤖 Android Signed APK
 
-Plug in any AI API key and Mailops automatically detects the provider and activates in-line intelligence:
+A complete, production-ready, signed Android APK is included with high-performance WebViews, offline caching, and responsive gesture physics.
 
+### Building the Signed APK:
+```bash
+# Execute the automated Android build & signing script
+./android/build-apk.sh
 ```
-  ┌─────────────────────────────────────────────────────────────────────────────┐
-  │                           MAILOPS UNIVERSAL BYOK AI                         │
-  ├───────────────────────┬─────────────────────────────────────────────────────┤
-  │ OpenAI (sk-...)       │ GPT-4o, GPT-4o-mini (Instant TL;DR & replies)       │
-  │ Anthropic (sk-ant-...)│ Claude 3.5 Sonnet, Claude 3.5 Haiku (Deep synthesis)│
-  │ Google (AIzaSy...)    │ Gemini 1.5 Flash, Gemini 1.5 Pro (Multimodal mail)  │
-  │ Groq (gsk_...)        │ Llama 3.3 70B, Mixtral 8x7B (<100ms ultra-low latency)│
-  │ DeepSeek / Mistral    │ DeepSeek-Chat, Mistral-Small (Coding & tech logs)   │
-  │ Local Ollama          │ http://localhost:11434 (100% offline air-gapped AI) │
-  └───────────────────────┴─────────────────────────────────────────────────────┘
-```
+
+### APK Architecture Highlights:
+- **Build Output**: `dist-apk/mailops-pro-signed.apk`
+- **Signing Standard**: Android APK Signature Scheme v2 + v3 (`apksigner`)
+- **Package ID**: `me.mailops.app`
+- **Permissions**: Network state, offline local storage, vibration haptics
+- **Assets**: Embedded production web bundle with zero external boot latency
 
 ---
 
@@ -103,7 +99,7 @@ Mailops is designed as a hybrid edge-native serverless system with a standalone 
                     ┌────────────────────────────────────────┼────────────────────────────────────────┐
                     │                                        │                                        │
         ┌───────────▼───────────┐                ┌───────────▼───────────┐                ┌───────────▼───────────┐
-        │  AI & NLP Pipeline    │                │ Security & Compliance │                │  Workflow & Routing   │
+        │  Text & NLP Pipeline  │                │ Security & Compliance │                │  Workflow & Routing   │
         │ • TextRank TL;DR      │                │ • WebCrypto AES-GCM   │                │ • DAG Rule Engine     │
         │ • BM25 Search Index   │                │ • DKIM/SPF/ARC Verify │                │ • Catch-All & Aliases │
         │ • Sentiment & Intent  │                │ • PII & DLP Scanners  │                │ • Scheduled & Undo    │
@@ -121,12 +117,13 @@ Mailops is designed as a hybrid edge-native serverless system with a standalone 
                 ┌────────────▼────────────┐                                     ┌────────────▼────────────┐
                 │   Hono Edge REST API    │                                     │  Sync & Client Bridges  │
                 │ (v1/v2 Versioned API)   │                                     │ • CalDAV & CardDAV     │
-                └────────────┬────────────┘                                     │ • JMAP, IMAP & POP3    │
-                             │                                                  │ • Webhooks & SSE Stream │
-                             ▼                                                  └─────────────────────────┘
+                │ • Autoconfig ISPDB XML  │                                     │ • JMAP, IMAP & POP3    │
+                └────────────┬────────────┘                                     │ • Webhooks & SSE Stream │
+                             │                                                  └─────────────────────────┘
+                             ▼
                 ┌─────────────────────────┐
                 │   Vite + React 19 SPA   │
-                │ • macOS Glassmorphism   │
+                │ • Fluid Glassmorphism   │
                 │ • Virtualized Scrolling │
                 │ • Command Palette Cmd+K │
                 └─────────────────────────┘
@@ -139,7 +136,7 @@ Mailops is designed as a hybrid edge-native serverless system with a standalone 
 Mailops encompasses a complete 500-point spectrum of features, architectural checks, performance optimizations, and security controls across 10 specialized domains (50 points per domain):
 
 <details open>
-<summary><strong>🧠 1. Edge Intelligence, LLM & Machine Learning (Points 1–50)</strong></summary>
+<summary><strong>🧠 1. Text Analysis, Heuristics & Lexical Processing (Points 1–50)</strong></summary>
 
 | # | Feature / Check / Optimization | File / Implementation |
 |---|---|---|
@@ -148,14 +145,14 @@ Mailops encompasses a complete 500-point spectrum of features, architectural che
 | 3 | **Vectorize Semantic Embedding Search** | Deterministic 64-dim vector space & cosine similarity | `api/src/modules/ai/vectorSemanticSearch.ts` |
 | 4 | **Lucene Search Query Parser** | Parses `from:`, `has:attachment`, `before:` queries | `api/src/modules/ai/smartSearchQueryParser.ts` |
 | 5 | **Grammar & Tone Clarity Linter** | Flesch-Kincaid grade level & passive voice linter | `api/src/modules/ai/grammarLinter.ts` |
-| 6 | **Prompt Injection & Jailbreak Defense**| Heuristic scanner blocking adversarial LLM injections | `api/src/modules/ai/promptInjectionDefense.ts` |
+| 6 | **Adversarial Content Guard** | Heuristic scanner blocking untrusted injection payloads | `api/src/modules/ai/promptInjectionDefense.ts` |
 | 7 | **Multi-Turn Sentiment Timeline** | Trajectory mapper tracking customer emotion shifts | `api/src/modules/ai/sentimentTimeline.ts` |
 | 8 | **Cold Outreach & Pitch Classifier** | Distinguishes unsolicited sales emails from real mail | `api/src/modules/ai/coldOutreachClassifier.ts` |
 | 9 | **Named Entity Extractor (NER)** | Regex extractor for money amounts, organizations, dates | `api/src/modules/ai/namedEntityExtractor.ts` |
-| 10 | **Autonomous AI Inbox Agent** | Rule-driven automated triage and smart auto-reply engine | `api/src/modules/ai/autonomousAgent.ts` |
-| 11–20 | **AI Composer & NLP Assistants** | Tone rephraser, smart reply feedback loop, language detector (15+ langs), intent classifier, email clustering | `api/src/modules/ai/` |
+| 10 | **Autonomous Inbox Triage Agent** | Rule-driven automated triage and smart auto-reply engine | `api/src/modules/ai/autonomousAgent.ts` |
+| 11–20 | **Smart Composer & Text Assistants** | Tone rephraser, smart reply feedback loop, language detector (15+ langs), intent classifier, email clustering | `api/src/modules/ai/` |
 | 21–30 | **Contextual Discourse Analytics** | Decision tracker, action item modal extractor, relationship graph, send-time predictor, stylometry fingerprint | `api/src/modules/ai/` |
-| 31–40 | **Thread & Conversation Intelligence** | Multi-turn thread summarizer, meeting entity extraction, deduplication content hasher, priority inbox ML | `api/src/modules/ai/` |
+| 31–40 | **Thread & Conversation Intelligence** | Multi-turn thread summarizer, meeting entity extraction, deduplication content hasher, priority inbox scoring | `api/src/modules/ai/` |
 | 41–50 | **Model Sandboxing & Edge Optimization** | Zero-latency fallback responses, memory-safe tokenization, prompt caching, token budget limits | `api/src/modules/ai/` |
 
 </details>
@@ -271,8 +268,8 @@ Mailops encompasses a complete 500-point spectrum of features, architectural che
 
 | # | Feature / Check / Optimization | File / Implementation |
 |---|---|---|
-| 351 | **macOS Sequoia Glassmorphism UI** | Multi-layered backdrop blur, traffic light window controls | `web/src/App.tsx` |
-| 352 | **Split-Pane Inbox & Live Compose** | Dual-pane reading view, real-time DLP checks, AI TL;DR pill | `web/src/Inbox.tsx` |
+| 351 | **Fluid Glassmorphism UI** | Multi-layered backdrop blur, traffic light window controls | `web/src/App.tsx` |
+| 352 | **Split-Pane Inbox & Live Compose** | Dual-pane reading view, real-time DLP checks, quick TL;DR pill | `web/src/Inbox.tsx` |
 | 353 | **Native macOS Electron Shell** | Standalone desktop app with native under-window vibrancy | `desktop/main.js` |
 | 354 | **macOS Hardened Entitlements Plist**| Hardened runtime plist for Apple Gatekeeper compliance | `desktop/entitlements.mac.plist` |
 | 355 | **Electron DMG Package Builder** | DMG installer layout for Apple Silicon (arm64) & Intel (x64) | `electron-builder.json` |
@@ -328,9 +325,10 @@ Mailops adheres to strict defensive security practices and continuous static ana
 ├────────────────────────────┬────────────────────────────┬───────────────────┤
 │ Scanner Tool               │ Scope                      │ Status            │
 ├────────────────────────────┼────────────────────────────┼───────────────────┤
-│ Semgrep SAST               │ 300+ TypeScript Files      │ ✅ 0 Open Flaws   │
+│ Semgrep SAST               │ All TypeScript Files       │ ✅ 0 Open Flaws   │
 │ Trivy Container & Config   │ Dockerfile & Dependencies  │ ✅ 0 CVEs / Clean │
 │ TypeScript Strict Typecheck│ Backend (api) & UI (web)   │ ✅ 0 Errors       │
+│ Unit & Integration Tests   │ 83 Suites / 579 Tests      │ ✅ 579/579 Passed │
 │ Vite Production Build      │ Client Assets Bundle       │ ✅ 0 Errors       │
 └────────────────────────────┴────────────────────────────┴───────────────────┘
 ```

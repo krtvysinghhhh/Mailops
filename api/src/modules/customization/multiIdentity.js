@@ -1,5 +1,5 @@
 /**
- * Multi-Identity / Persona Management Module (Inspired by Thunderbird Account Identities)
+ * Multi-Identity / Persona Management Module (Standard Multi-Identity Engine)
  */
 /**
  * Resolves the best identity to use when replying or sending from a specific email address

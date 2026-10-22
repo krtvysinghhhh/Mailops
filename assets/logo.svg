@@ -1,0 +1,26 @@
+<svg width="96" height="96" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mailops-bg" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="mailops-edge" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#475569" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="mailops-accent" x1="12" y1="16" x2="36" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <filter id="subtle-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.25" />
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="40" height="40" rx="12" fill="url(#mailops-bg)" stroke="url(#mailops-edge)" stroke-width="1.2" filter="url(#subtle-shadow)" />
+  <path d="M 12 16 L 24 26 L 12 34 Z" fill="#334155" fill-opacity="0.5" />
+  <path d="M 36 16 L 24 26 L 36 34 Z" fill="#334155" fill-opacity="0.3" />
+  <path d="M 12 34 L 24 25 L 36 34 Z" fill="#1e293b" stroke="#475569" stroke-width="0.8" />
+  <path d="M 12 16 L 24 27 L 36 16" stroke="url(#mailops-accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="24" cy="27" r="2.2" fill="#38bdf8" />
+</svg>

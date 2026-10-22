@@ -1,5 +1,5 @@
 /**
- * Account Auto-Discovery Engine & Provider Presets (Inspired by Thunderbird ISPDB)
+ * Account Auto-Discovery Engine & Provider Presets (Standard ISPDB Format)
  * Supports Gmail, Outlook, iCloud, Yahoo, Fastmail, Zoho, and custom IMAP/SMTP auto-configuration.
  */
 

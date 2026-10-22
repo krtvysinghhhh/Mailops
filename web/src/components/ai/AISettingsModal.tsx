@@ -106,8 +106,8 @@ export const AISettingsModal: React.FC<AISettingsModalProps> = ({ isOpen, onClos
               ✨
             </div>
             <div>
-              <h3 className="font-semibold text-sm">Universal Bring-Your-Own-Key AI</h3>
-              <p className="text-[11px] text-zinc-400">Plug in any AI API key with automatic provider detection</p>
+              <h3 className="font-semibold text-sm">Universal Language Engine Gateway</h3>
+              <p className="text-[11px] text-zinc-400">Plug in any provider API key with automatic provider detection</p>
             </div>
           </div>
           <button onClick={onClose} className="text-zinc-400 hover:text-zinc-600 dark:hover:text-zinc-200 text-sm">
@@ -201,7 +201,7 @@ export const AISettingsModal: React.FC<AISettingsModalProps> = ({ isOpen, onClos
               onClick={handleSave}
               className="px-4 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold shadow-md shadow-indigo-600/30 transition-all"
             >
-              Save AI Configuration
+              Save Configuration
             </button>
           </div>
         </div>

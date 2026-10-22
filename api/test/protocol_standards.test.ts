@@ -11,7 +11,7 @@ import {
 } from '../src/modules/security/autocrypt';
 
 import {
-  generateThunderbirdAutoconfigXml,
+  generateIspdbAutoconfigXml,
   generateOutlookAutodiscoverXml,
   generateAppleMobileConfig
 } from '../src/modules/protocols/autoconfig';
@@ -107,9 +107,9 @@ describe('Mailops Protocol Standards & Sync Architecture Suite', () => {
     });
   });
 
-  describe('2. Thunderbird, Apple & Outlook Auto-Configuration Protocols', () => {
-    it('should generate valid Mozilla Thunderbird clientConfig XML', () => {
-      const xml = generateThunderbirdAutoconfigXml({ domain: 'mailops.me' });
+  describe('2. ISPDB, Apple & Outlook Auto-Configuration Protocols', () => {
+    it('should generate valid ISPDB clientConfig XML', () => {
+      const xml = generateIspdbAutoconfigXml({ domain: 'mailops.me' });
       assert.match(xml, /<emailProvider id="mailops\.me">/);
       assert.match(xml, /<incomingServer type="imap">/);
       assert.match(xml, /<outgoingServer type="smtp">/);

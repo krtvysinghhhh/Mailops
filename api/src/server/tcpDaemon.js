@@ -1,7 +1,7 @@
 /**
  * Module: Standalone Production TCP Socket Server for IMAP & SMTP
  *
- * Provides raw TCP socket listeners for native mail clients (Thunderbird, Apple Mail, Outlook)
+ * Provides raw TCP socket listeners for native mail clients (Apple Mail, Outlook, Desktop Clients)
  * when running Mailops in standalone Node.js or Docker environments.
  */
 import * as net from 'net';

@@ -223,7 +223,7 @@ export const MobileMailClient: React.FC = () => {
     setAiOutput(null);
 
     let prompt = '';
-    let system = 'You are Mailops AI assistant. Provide concise, clear, and actionable results.';
+    let system = 'You are Mailops executive assistant. Provide concise, clear, and actionable results.';
 
     if (actionType === 'summary') {
       prompt = `Summarize the following email in 2 crisp bullet points and note any required actions:\n\nSubject: ${selectedEmail.subject}\nFrom: ${selectedEmail.senderName} (${selectedEmail.senderEmail})\n\n${selectedEmail.body}`;
@@ -241,8 +241,8 @@ export const MobileMailClient: React.FC = () => {
       const result = await executeAICompletion(prompt, system);
       setAiOutput({
         title: actionType === 'summary' ? `⚡ TL;DR Summary (${result.model})` :
-               actionType === 'reply' ? `🤖 Suggested Reply (${result.model})` :
-               actionType === 'tasks' ? `📋 Action Items (${result.model})` : `✨ AI Response (${result.model})`,
+               actionType === 'reply' ? `⚡ Suggested Reply (${result.model})` :
+               actionType === 'tasks' ? `📋 Action Items (${result.model})` : `✨ Executive Response (${result.model})`,
         content: result.text
       });
       if (actionType === 'reply') {
@@ -251,7 +251,7 @@ export const MobileMailClient: React.FC = () => {
     } catch (e: any) {
       setAiOutput({
         title: 'Error',
-        content: `AI generation failed: ${e.message}`
+        content: `Generation failed: ${e.message}`
       });
     } finally {
       setIsAiLoading(false);
@@ -322,7 +322,7 @@ export const MobileMailClient: React.FC = () => {
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Search all emails or ask AI..."
+            placeholder="Search all emails, folders, contacts..."
             className="w-full pl-7 pr-7 py-1.5 bg-zinc-950/70 border border-zinc-700/60 focus:border-indigo-500 rounded-xl text-xs text-zinc-100 placeholder-zinc-500 focus:outline-none focus:ring-1 focus:ring-indigo-500"
           />
           {searchQuery && (
@@ -348,7 +348,7 @@ export const MobileMailClient: React.FC = () => {
           <button
             onClick={() => setIsAISettingsOpen(true)}
             className="p-2 rounded-xl bg-indigo-600/20 hover:bg-indigo-600/30 border border-indigo-500/40 text-indigo-300 text-xs transition-all active:scale-95"
-            title="Configure Bring-Your-Own-Key AI"
+            title="Configure Intelligence Provider Gateway"
           >
             ✨
           </button>
@@ -587,12 +587,12 @@ export const MobileMailClient: React.FC = () => {
               </div>
             )}
 
-            {/* Universal BYOK AI Bar */}
+            {/* Universal Intelligence Bar */}
             <div className="p-3 bg-gradient-to-br from-indigo-950/30 to-purple-950/30 border border-indigo-800/40 rounded-2xl space-y-2">
               <div className="flex items-center justify-between text-xs">
                 <span className="font-semibold text-indigo-300 flex items-center space-x-1.5">
                   <span>✨</span>
-                  <span>Mailops Universal AI Assistant</span>
+                  <span>Mailops Executive Assistant</span>
                 </span>
                 <span className="text-[10px] text-zinc-400 font-mono">
                   {loadAIConfig().provider.toUpperCase()}
@@ -612,7 +612,7 @@ export const MobileMailClient: React.FC = () => {
                   disabled={isAiLoading}
                   className="px-2.5 py-1 rounded-lg bg-zinc-800 hover:bg-indigo-600 text-[11px] font-medium text-zinc-200 hover:text-white transition-all shrink-0"
                 >
-                  🤖 Smart Reply
+                  ⚡ Smart Reply
                 </button>
                 <button
                   onClick={() => runAIAction('tasks')}
@@ -623,13 +623,13 @@ export const MobileMailClient: React.FC = () => {
                 </button>
               </div>
 
-              {/* Custom AI Prompt Box */}
+              {/* Custom Prompt Box */}
               <div className="flex items-center space-x-2 mt-1">
                 <input
                   type="text"
                   value={customAiPrompt}
                   onChange={(e) => setCustomAiPrompt(e.target.value)}
-                  placeholder="Ask anything about this email..."
+                  placeholder="Transform or query this email..."
                   className="flex-1 px-3 py-1.5 bg-zinc-950/80 border border-zinc-700/60 rounded-xl text-xs text-zinc-100 placeholder-zinc-500 focus:outline-none"
                 />
                 <button
@@ -637,15 +637,15 @@ export const MobileMailClient: React.FC = () => {
                   disabled={isAiLoading || !customAiPrompt.trim()}
                   className="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold transition-all disabled:opacity-40"
                 >
-                  Ask
+                  Run
                 </button>
               </div>
 
-              {/* AI Output Card */}
+              {/* Output Card */}
               {isAiLoading && (
                 <div className="p-3 bg-zinc-900/90 rounded-xl border border-zinc-800 text-xs flex items-center space-x-2 text-indigo-300">
                   <span className="w-3.5 h-3.5 border-2 border-indigo-400 border-t-transparent rounded-full animate-spin" />
-                  <span>Processing with AI Engine...</span>
+                  <span>Processing request...</span>
                 </div>
               )}
 

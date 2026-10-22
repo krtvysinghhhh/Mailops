@@ -10,10 +10,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ### 🚀 Major Milestone: 100+ Enterprise Features Initial Release
 
-#### 🧠 AI & Intelligent Email Management
-- **TextRank Extractive Summarizer**: One-sentence TL;DR generation and bulleted takeaways without third-party AI APIs.
+#### 🧠 Intelligent Text Analysis & Lexical Processing
+- **TextRank Extractive Summarizer**: One-sentence TL;DR generation and bulleted takeaways without external dependencies.
 - **BM25 Search Engine**: Full-text inverted index supporting fuzzy matching, boolean filters, and typo tolerance.
-- **Autonomous AI Agent**: Rule-based automated inbox triage and contextual auto-replies.
+- **Autonomous Triage Agent**: Rule-based automated inbox triage and contextual auto-replies.
 - **Sentiment & Intent Classification**: Polarity analysis and communicative intent extraction.
 - **Smart Reply & Feedback Loop**: Dynamic contextual suggestions that adapt to user preference.
 - **Meeting & Calendar Extractor**: Natural language date/time parsing directly into event objects.
@@ -51,7 +51,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - **CalDAV Server (RFC 5545)**: iCalendar support for native Apple/Google Calendar sync.
 - **CardDAV Server (RFC 6352)**: vCard contact sync with mobile devices.
 - **JMAP Protocol Server (RFC 8620)**: Modern JSON Mail Access Protocol endpoint.
-- **Lightweight IMAP Bridge**: Compatibility layer for Thunderbird and Apple Mail.
+- **Lightweight IMAP Bridge**: Compatibility layer for desktop mail clients, Apple Mail, and mobile apps.
 - **Plugin System & Marketplace**: Hook-based extensibility with verified directory.
 - **White-Label SaaS Mode**: Multi-tenant isolation with custom CSS and domain branding.
 - **Production Docker Container**: Standalone multi-stage Docker build for self-hosting on any VPS.

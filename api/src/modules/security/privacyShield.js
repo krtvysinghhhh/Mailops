@@ -1,5 +1,5 @@
 /**
- * Privacy Shield & Remote Content Blocker (Inspired by Thunderbird Content Policy & K-9 Privacy)
+ * Privacy Shield & Remote Content Blocker (Zero-Leak Content Security Guard)
  */
 /**
  * Sanitizes HTML content by neutralizing remote resource fetches unless sender is explicitly whitelisted

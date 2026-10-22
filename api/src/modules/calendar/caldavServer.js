@@ -2,7 +2,7 @@
  * CalDAV Calendar Server (RFC 4791 / RFC 5545 / RFC 4918 WebDAV)
  *
  * Provides iCalendar parsing/generation and WebDAV Multi-Status XML responders
- * for Apple Calendar, Thunderbird, and DAVx5 synchronization.
+ * for Apple Calendar, desktop calendar clients, and DAVx5 synchronization.
  */
 const eventsStore = new Map();
 export function createEvent(userId, title, startTime, endTime, attendees = []) {

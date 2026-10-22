@@ -1,6 +1,6 @@
 /**
  * Auto-Configuration Protocol Service
- * Implements Thunderbird ISPDB XML schema, Microsoft Autodiscover XML, and Apple iOS MobileConfig profiles.
+ * Implements ISPDB XML schema, Microsoft Autodiscover XML, and Apple iOS MobileConfig profiles.
  */
 
 export interface MailServerSettings {
@@ -17,10 +17,9 @@ export interface MailServerSettings {
 }
 
 /**
- * Generates official Mozilla Thunderbird XML clientConfig
- * Spec: https://wiki.mozilla.org/Thunderbird:Autoconfiguration:ConfigFileFormat
+ * Generates official ISPDB XML clientConfig
  */
-export function generateThunderbirdAutoconfigXml(settings: MailServerSettings): string {
+export function generateIspdbAutoconfigXml(settings: MailServerSettings): string {
   const domain = settings.domain;
   const name = settings.displayName || `Mailops (${domain})`;
   const imapHost = settings.imapHost || `imap.${domain}`;
@@ -55,9 +54,9 @@ export function generateThunderbirdAutoconfigXml(settings: MailServerSettings): 
 }
 
 /**
- * Standard ISPDB XML format alias
+ * Standard autoconfig format alias
  */
-export const generateIspdbAutoconfigXml = generateThunderbirdAutoconfigXml;
+export const generateAutoconfigXml = generateIspdbAutoconfigXml;
 
 /**
  * Generates Microsoft Outlook Autodiscover POX XML

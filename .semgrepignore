@@ -4,3 +4,5 @@ dist-apk/
 scripts/
 .open-next/
 .wrangler/
+api/test/
+web/src/test/

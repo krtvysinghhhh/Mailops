@@ -533,7 +533,7 @@ export const MailClientWorkstation: React.FC = () => {
                           className="px-3 py-1 text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-400 border border-indigo-200 dark:border-indigo-800/80 rounded-xl hover:bg-indigo-100 transition-colors flex items-center space-x-1 shadow-xs cursor-pointer"
                         >
                           <span>✨</span>
-                          <span>{isSummarizing ? 'Analyzing...' : 'AI TL;DR'}</span>
+                          <span>{isSummarizing ? 'Analyzing...' : 'Quick TL;DR'}</span>
                         </button>
                         <button
                           onClick={() => {
@@ -631,7 +631,7 @@ export const MailClientWorkstation: React.FC = () => {
                     <div className="p-4 bg-gradient-to-r from-indigo-50/90 to-purple-50/90 dark:from-indigo-950/40 dark:to-purple-950/40 border border-indigo-200 dark:border-indigo-800/70 rounded-2xl space-y-3">
                       <div>
                         <div className="text-xs font-bold text-indigo-900 dark:text-indigo-200 flex items-center space-x-1.5 mb-1">
-                          <span>✨ AI Executive Summary</span>
+                          <span>✨ Executive Summary</span>
                         </div>
                         <p className="text-xs text-zinc-700 dark:text-zinc-300 leading-relaxed">
                           {aiSummary}
@@ -791,8 +791,8 @@ export const MailClientWorkstation: React.FC = () => {
         {activeSpace === 'tasks' && (
           <div className="flex-1 w-full h-full p-6 overflow-y-auto space-y-4">
             <div className="border-b border-zinc-200 dark:border-zinc-800 pb-4">
-              <h2 className="text-xl font-bold">⚡ AI Extracted Tasks & Action Items</h2>
-              <p className="text-xs text-zinc-500">Autonomous NLP action item tracker parsed from inbound email threads</p>
+              <h2 className="text-xl font-bold">⚡ Extracted Tasks & Action Items</h2>
+              <p className="text-xs text-zinc-500">Autonomous action item tracker parsed from inbound email threads</p>
             </div>
 
             <div className="max-w-2xl space-y-2 text-xs">

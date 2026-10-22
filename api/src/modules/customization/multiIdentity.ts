@@ -1,5 +1,5 @@
 /**
- * Multi-Identity / Persona Management Module (Inspired by Thunderbird Account Identities)
+ * Multi-Identity / Persona Management Module (Standard Multi-Identity Engine)
  */
 
 export interface SenderIdentity {
