@@ -2,13 +2,13 @@
  * Mailops AI & Smart Features Suite (Features 1 - 10)
  * Pure TypeScript implementations with zero external NPM dependencies.
  */
-export * from './smartReply';
+export * from './smartreply';
 export * from './summarizer';
 export * from './categorization';
 export * from './sentiment';
-export * from './taskExtractor';
-export * from './searchEngine';
-export * from './decisionTracker';
-export * from './nudgeEngine';
-export * from './tonePolish';
-export * from './unsubscribeParser';
+export * from './taskextractor';
+export * from './searchengine';
+export * from './decisiontracker';
+export * from './nudgeengine';
+export * from './tonepolish';
+export * from './unsubscribeparser';

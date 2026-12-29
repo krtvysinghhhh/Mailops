@@ -4,11 +4,11 @@
 
 export * from './rbac';
 export * from './assignments';
-export * from './internalNotes';
+export * from './internalnotes';
 export * from './presence';
 export * from './drafts';
 export * from './mentions';
-export * from './auditLog';
-export * from './shareLinks';
-export * from './tagHierarchy';
-export * from './crmSidebar';
+export * from './auditlog';
+export * from './sharelinks';
+export * from './taghierarchy';
+export * from './crmsidebar';

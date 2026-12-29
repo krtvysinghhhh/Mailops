@@ -20,7 +20,7 @@ import { collaborationRouter } from './routes/collaboration';
 import { securityRouter } from './routes/security';
 import { customizationRouter } from './routes/customization';
 import { accountsRouter } from './routes/accounts';
-import { MailopsTCPDaemon } from './server/tcpDaemon';
+import { MailopsTCPDaemon } from './server/tcpdaemon';
 
 const serverApp = new Hono();
 

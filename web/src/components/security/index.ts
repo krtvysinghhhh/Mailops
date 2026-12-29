@@ -2,13 +2,13 @@
  * Security & Compliance Suite Components Barrel
  */
 
-export * from './AuthStatusBadge';
-export * from './PhishingWarningBanner';
-export * from './EncryptedMailViewer';
-export * from './AttachmentScannerChip';
-export * from './DlpWarningModal';
-export * from './TrackingShieldBadge';
-export * from './ConfidentialComposeModal';
-export * from './TwoFactorSetupModal';
-export * from './RateLimitToast';
-export * from './GdprExportCard';
+export * from './authstatusbadge';
+export * from './phishingwarningbanner';
+export * from './encryptedmailviewer';
+export * from './attachmentscannerchip';
+export * from './dlpwarningmodal';
+export * from './trackingshieldbadge';
+export * from './confidentialcomposemodal';
+export * from './twofactorsetupmodal';
+export * from './ratelimittoast';
+export * from './gdprexportcard';

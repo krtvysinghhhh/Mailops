@@ -19,34 +19,34 @@ import {
 import {
   parseICalendar,
   generateIcsRsvpReply
-} from '../src/modules/calendar/icalRsvp';
+} from '../src/modules/calendar/icalrsvp';
 
 import {
   parseVCard,
   serializeVCard,
   generateCardDavMultiStatus
-} from '../src/modules/contacts/carddavSync';
+} from '../src/modules/contacts/carddavsync';
 
 import {
   compileSieveScript,
   executeSieveRules,
   EmailContext
-} from '../src/modules/productivity/sieveEngine';
+} from '../src/modules/productivity/sieveengine';
 
 import {
   computeQresyncDelta,
   SyncMessageState
-} from '../src/modules/protocols/qresyncEngine';
+} from '../src/modules/protocols/qresyncengine';
 
 import {
   resolveIdentityForSender,
   formatFromHeader,
   SenderIdentity
-} from '../src/modules/customization/multiIdentity';
+} from '../src/modules/customization/multiidentity';
 
 import {
   applyPrivacyShield
-} from '../src/modules/security/privacyShield';
+} from '../src/modules/security/privacyshield';
 
 describe('Mailops Protocol Standards & Sync Architecture Suite', () => {
 

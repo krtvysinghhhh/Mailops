@@ -6,12 +6,12 @@ import {
   markdownToHtml,
   htmlToMarkdown,
   checkMarkdownShortcutTrigger,
-} from '../../utils/markdownParser';
+} from '../../utils/markdownparser';
 
 import {
   generateEml,
   parseEml,
-} from '../../utils/emlGenerator';
+} from '../../utils/emlgenerator';
 
 import {
   generateCssVariables,

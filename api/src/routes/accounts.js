@@ -1,5 +1,5 @@
 import { Hono } from 'hono';
-import { discoverServerSettings, KNOWN_PROVIDER_PRESETS } from '../modules/auth/accountDiscovery';
+import { discoverServerSettings, KNOWN_PROVIDER_PRESETS } from '../modules/auth/accountdiscovery';
 export const accountsRouter = new Hono();
 // List known provider presets for fast login UI
 accountsRouter.get('/presets', (c) => {

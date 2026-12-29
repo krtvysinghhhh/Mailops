@@ -141,15 +141,15 @@ Mailops encompasses a complete 500-point spectrum of features, architectural che
 | # | Feature / Check / Optimization | File / Implementation |
 |---|---|---|
 | 1 | **TextRank Extractive Summarizer** | Graph-based centrality sentence scoring | `api/src/modules/ai/summarizer.ts` |
-| 2 | **BM25 Inverted Full-Text Search** | Lexical term-frequency / inverse-doc search | `api/src/modules/ai/searchEngine.ts` |
-| 3 | **Vectorize Semantic Embedding Search** | Deterministic 64-dim vector space & cosine similarity | `api/src/modules/ai/vectorSemanticSearch.ts` |
-| 4 | **Lucene Search Query Parser** | Parses `from:`, `has:attachment`, `before:` queries | `api/src/modules/ai/smartSearchQueryParser.ts` |
-| 5 | **Grammar & Tone Clarity Linter** | Flesch-Kincaid grade level & passive voice linter | `api/src/modules/ai/grammarLinter.ts` |
-| 6 | **Adversarial Content Guard** | Heuristic scanner blocking untrusted injection payloads | `api/src/modules/ai/promptInjectionDefense.ts` |
-| 7 | **Multi-Turn Sentiment Timeline** | Trajectory mapper tracking customer emotion shifts | `api/src/modules/ai/sentimentTimeline.ts` |
-| 8 | **Cold Outreach & Pitch Classifier** | Distinguishes unsolicited sales emails from real mail | `api/src/modules/ai/coldOutreachClassifier.ts` |
-| 9 | **Named Entity Extractor (NER)** | Regex extractor for money amounts, organizations, dates | `api/src/modules/ai/namedEntityExtractor.ts` |
-| 10 | **Autonomous Inbox Triage Agent** | Rule-driven automated triage and smart auto-reply engine | `api/src/modules/ai/autonomousAgent.ts` |
+| 2 | **BM25 Inverted Full-Text Search** | Lexical term-frequency / inverse-doc search | `api/src/modules/ai/searchengine.ts` |
+| 3 | **Vectorize Semantic Embedding Search** | Deterministic 64-dim vector space & cosine similarity | `api/src/modules/ai/vectorsemanticsearch.ts` |
+| 4 | **Lucene Search Query Parser** | Parses `from:`, `has:attachment`, `before:` queries | `api/src/modules/ai/smartsearchqueryparser.ts` |
+| 5 | **Grammar & Tone Clarity Linter** | Flesch-Kincaid grade level & passive voice linter | `api/src/modules/ai/grammarlinter.ts` |
+| 6 | **Adversarial Content Guard** | Heuristic scanner blocking untrusted injection payloads | `api/src/modules/ai/promptinjectiondefense.ts` |
+| 7 | **Multi-Turn Sentiment Timeline** | Trajectory mapper tracking customer emotion shifts | `api/src/modules/ai/sentimenttimeline.ts` |
+| 8 | **Cold Outreach & Pitch Classifier** | Distinguishes unsolicited sales emails from real mail | `api/src/modules/ai/coldoutreachclassifier.ts` |
+| 9 | **Named Entity Extractor (NER)** | Regex extractor for money amounts, organizations, dates | `api/src/modules/ai/namedentityextractor.ts` |
+| 10 | **Autonomous Inbox Triage Agent** | Rule-driven automated triage and smart auto-reply engine | `api/src/modules/ai/autonomousagent.ts` |
 | 11–20 | **Smart Composer & Text Assistants** | Tone rephraser, smart reply feedback loop, language detector (15+ langs), intent classifier, email clustering | `api/src/modules/ai/` |
 | 21–30 | **Contextual Discourse Analytics** | Decision tracker, action item modal extractor, relationship graph, send-time predictor, stylometry fingerprint | `api/src/modules/ai/` |
 | 31–40 | **Thread & Conversation Intelligence** | Multi-turn thread summarizer, meeting entity extraction, deduplication content hasher, priority inbox scoring | `api/src/modules/ai/` |
@@ -162,16 +162,16 @@ Mailops encompasses a complete 500-point spectrum of features, architectural che
 
 | # | Feature / Check / Optimization | File / Implementation |
 |---|---|---|
-| 51 | **Visual DAG Workflow Engine** | Directed acyclic graph automation pipeline with branch logic | `api/src/modules/productivity/visualDagWorkflow.ts` |
-| 52 | **AST Trigger-Condition-Action Filter** | Recursive AST evaluator for custom rule automation | `api/src/modules/productivity/filterEngine.ts` |
-| 53 | **JWZ RFC 5322 Thread Reconstruction** | Strict References / In-Reply-To tree builder | `api/src/modules/productivity/jwzThreading.ts` |
-| 54 | **Scheduled Send Queue** | Millisecond-accurate dispatch queue with instant cancellation | `api/src/modules/productivity/scheduledSend.ts` |
-| 55 | **Undo Send Grace Buffer** | 5s–30s configurable grace window with zero-delay rollback | `api/src/modules/productivity/undoSend.ts` |
-| 56 | **Snooze & Calendar Rescheduler** | Conflict-aware email snooze with quiet-hours protection | `api/src/modules/productivity/snoozeRescheduler.ts` |
-| 57 | **Signature Auto-Selector** | Recipient-domain-aware internal/external signature injection | `api/src/modules/productivity/signatureAutoSelector.ts` |
-| 58 | **Smart Forwarder with Redaction** | Strips internal commentary and JWT tokens prior to forward | `api/src/modules/productivity/smartForwarder.ts` |
-| 59 | **Canned Response Fuzzy Search** | Levenshtein snippet lookup for `/shortcut` template expansion | `api/src/modules/productivity/cannedReplySearch.ts` |
-| 60 | **Prototype-Pollution-Safe Template Engine** | Secure template engine blocking `__proto__` and `constructor` | `api/src/modules/productivity/templateEngine.ts` |
+| 51 | **Visual DAG Workflow Engine** | Directed acyclic graph automation pipeline with branch logic | `api/src/modules/productivity/visualdagworkflow.ts` |
+| 52 | **AST Trigger-Condition-Action Filter** | Recursive AST evaluator for custom rule automation | `api/src/modules/productivity/filterengine.ts` |
+| 53 | **JWZ RFC 5322 Thread Reconstruction** | Strict References / In-Reply-To tree builder | `api/src/modules/productivity/jwzthreading.ts` |
+| 54 | **Scheduled Send Queue** | Millisecond-accurate dispatch queue with instant cancellation | `api/src/modules/productivity/scheduledsend.ts` |
+| 55 | **Undo Send Grace Buffer** | 5s–30s configurable grace window with zero-delay rollback | `api/src/modules/productivity/undosend.ts` |
+| 56 | **Snooze & Calendar Rescheduler** | Conflict-aware email snooze with quiet-hours protection | `api/src/modules/productivity/snoozerescheduler.ts` |
+| 57 | **Signature Auto-Selector** | Recipient-domain-aware internal/external signature injection | `api/src/modules/productivity/signatureautoselector.ts` |
+| 58 | **Smart Forwarder with Redaction** | Strips internal commentary and JWT tokens prior to forward | `api/src/modules/productivity/smartforwarder.ts` |
+| 59 | **Canned Response Fuzzy Search** | Levenshtein snippet lookup for `/shortcut` template expansion | `api/src/modules/productivity/cannedreplysearch.ts` |
+| 60 | **Prototype-Pollution-Safe Template Engine** | Secure template engine blocking `__proto__` and `constructor` | `api/src/modules/productivity/templateengine.ts` |
 | 61–75 | **Inbox Navigation & Command Palette** | Superhuman VIM bindings (`j/k`, `e`, `r`, `c`), global `Cmd+K`, batch bulk actions, focus mode, pin queue | `api/src/modules/productivity/` |
 | 76–100 | **Offline & Background Sync** | IndexedDB offline mutation queue, read time estimator, smart compose, daily digest compiler | `api/src/modules/productivity/` |
 
@@ -182,12 +182,12 @@ Mailops encompasses a complete 500-point spectrum of features, architectural che
 
 | # | Feature / Check / Optimization | File / Implementation |
 |---|---|---|
-| 101 | **Real-Time Multiplayer Drafting** | Operational transform (OT) collaborative text merger & cursors | `api/src/modules/collaboration/multiplayerEditor.ts` |
-| 102 | **Team Handoff Protocol** | Formats context, sentiment, and open tasks for ticket transfer | `api/src/modules/collaboration/teamHandoffProtocol.ts` |
-| 103 | **Customer Tier & LTV Badges** | Computes VIP, Enterprise, and Growth badges based on spend | `api/src/modules/collaboration/customerTierBadge.ts` |
-| 104 | **Automated Knowledge Base Linker** | Suggests matching documentation articles inside composer | `api/src/modules/collaboration/knowledgeAutoLinker.ts` |
-| 105 | **SLA Breach Forecast Predictor** | Machine estimate forecasting queue delays and SLA violations | `api/src/modules/collaboration/slaBreachPredictor.ts` |
-| 106 | **AES-256-GCM Encrypted Team Chat** | Hardened team chat with explicit `{ authTagLength: 16 }` | `api/src/modules/collaboration/encryptedChat.ts` |
+| 101 | **Real-Time Multiplayer Drafting** | Operational transform (OT) collaborative text merger & cursors | `api/src/modules/collaboration/multiplayereditor.ts` |
+| 102 | **Team Handoff Protocol** | Formats context, sentiment, and open tasks for ticket transfer | `api/src/modules/collaboration/teamhandoffprotocol.ts` |
+| 103 | **Customer Tier & LTV Badges** | Computes VIP, Enterprise, and Growth badges based on spend | `api/src/modules/collaboration/customertierbadge.ts` |
+| 104 | **Automated Knowledge Base Linker** | Suggests matching documentation articles inside composer | `api/src/modules/collaboration/knowledgeautolinker.ts` |
+| 105 | **SLA Breach Forecast Predictor** | Machine estimate forecasting queue delays and SLA violations | `api/src/modules/collaboration/slabreachpredictor.ts` |
+| 106 | **AES-256-GCM Encrypted Team Chat** | Hardened team chat with explicit `{ authTagLength: 16 }` | `api/src/modules/collaboration/encryptedchat.ts` |
 | 107–120 | **Shared Team Inboxes & RBAC** | Owner/Admin/Member/Viewer roles, thread delegation, live collision alerts, private internal notes | `api/src/modules/collaboration/` |
 | 121–150 | **Customer Service & Operations** | 5-star CSAT surveys, agent resolution leaderboards, round-robin rotation, draft approval workflows | `api/src/modules/collaboration/` |
 
@@ -199,13 +199,13 @@ Mailops encompasses a complete 500-point spectrum of features, architectural che
 | # | Feature / Check / Optimization | File / Implementation |
 |---|---|---|
 | 151 | **WebCrypto AES-256-GCM Envelope** | PBKDF2 100K-iteration key derivation + RSA-OAEP key wrapping | `api/src/modules/security/webcrypto_envelope.ts` |
-| 152 | **Native OpenPGP Keypair Manager** | 2048-bit RSA-OAEP generation, fingerprinting, and armored I/O | `api/src/modules/security/pgpKeyManager.ts` |
-| 153 | **S/MIME PKCS#7 Certificate Verifier** | Verifies S/MIME digital signatures on incoming corporate mail | `api/src/modules/security/smimeVerifier.ts` |
-| 154 | **Attachment ZIP Bomb Inspector** | High-ratio compression inspector & nested archive scanner | `api/src/modules/security/zipArchiveInspector.ts` |
-| 155 | **Honeytoken Spam Trap Manager** | Ingests decoy address triggers to retrain Bayesian filters | `api/src/modules/security/honeytokenTrap.ts` |
-| 156 | **TLS Cipher Suite Validator** | Enforces TLS 1.3 / 1.2 and blocks deprecated legacy ciphers | `api/src/modules/security/tlsCipherValidator.ts` |
+| 152 | **Native OpenPGP Keypair Manager** | 2048-bit RSA-OAEP generation, fingerprinting, and armored I/O | `api/src/modules/security/pgpkeymanager.ts` |
+| 153 | **S/MIME PKCS#7 Certificate Verifier** | Verifies S/MIME digital signatures on incoming corporate mail | `api/src/modules/security/smimeverifier.ts` |
+| 154 | **Attachment ZIP Bomb Inspector** | High-ratio compression inspector & nested archive scanner | `api/src/modules/security/ziparchiveinspector.ts` |
+| 155 | **Honeytoken Spam Trap Manager** | Ingests decoy address triggers to retrain Bayesian filters | `api/src/modules/security/honeytokentrap.ts` |
+| 156 | **TLS Cipher Suite Validator** | Enforces TLS 1.3 / 1.2 and blocks deprecated legacy ciphers | `api/src/modules/security/tlsciphervalidator.ts` |
 | 157 | **Luhn Algorithm DLP Scanner** | Detects credit cards, SSNs, JWTs, and private keys pre-send | `api/src/modules/security/dlp_scanner.ts` |
-| 158 | **Zero-Trust HTML Sandboxing** | Strips scripts, event handlers, and iframes before rendering | `api/src/modules/security/htmlSandbox.ts` |
+| 158 | **Zero-Trust HTML Sandboxing** | Strips scripts, event handlers, and iframes before rendering | `api/src/modules/security/htmlsandbox.ts` |
 | 159 | **RFC 6238 TOTP Authenticator** | Pure JS 6-digit TOTP generator with SVG QR code rendering | `api/src/modules/security/totp.ts` |
 | 160 | **FIDO2 WebAuthn Passkeys** | Biometric hardware authentication for passwordless login | `api/src/modules/auth/passkeys.ts` |
 | 161–180 | **Authentication Protocols** | Strict DKIM verifier, recursive SPF DNS validator, DMARC alignment, ARC chain verification, homograph defense | `api/src/modules/security/` |
@@ -218,14 +218,14 @@ Mailops encompasses a complete 500-point spectrum of features, architectural che
 
 | # | Feature / Check / Optimization | File / Implementation |
 |---|---|---|
-| 201 | **Standalone Raw TCP Daemon** | Native `net.createServer` TCP socket listener for IMAP/SMTP | `api/src/server/tcpDaemon.ts` |
-| 202 | **WebDAV CalDAV Calendar Server** | RFC 4918 / RFC 4791 Multi-Status XML responders for PROPFIND/REPORT | `api/src/modules/calendar/caldavServer.ts` |
-| 203 | **CardDAV Contact Server** | RFC 6352 vCard address book synchronization endpoint | `api/src/modules/contacts/carddavServer.ts` |
-| 204 | **JMAP Protocol Server (RFC 8620/8621)**| Next-generation JSON Mail Access Protocol endpoint | `api/src/modules/protocols/jmapServer.ts` |
-| 205 | **POP3 Protocol Bridge (RFC 1939)** | Authenticated POP3 server for legacy desktop mail clients | `api/src/modules/protocols/pop3Bridge.ts` |
-| 206 | **Authenticated SMTP Relay (RFC 6409)**| RFC 6409 SMTP submission bridge mapping to D1 queue | `api/src/modules/protocols/smtpRelayBridge.ts` |
-| 207 | **GraphQL Mailbox Query Resolver** | Schema and execution resolver for flexible inbox querying | `api/src/modules/protocols/graphqlResolver.ts` |
-| 208 | **Protobuf / gRPC Event Emitter** | High-throughput event serialization for microservice ingestion | `api/src/modules/protocols/grpcEventEmitter.ts` |
+| 201 | **Standalone Raw TCP Daemon** | Native `net.createServer` TCP socket listener for IMAP/SMTP | `api/src/server/tcpdaemon.ts` |
+| 202 | **WebDAV CalDAV Calendar Server** | RFC 4918 / RFC 4791 Multi-Status XML responders for PROPFIND/REPORT | `api/src/modules/calendar/caldavserver.ts` |
+| 203 | **CardDAV Contact Server** | RFC 6352 vCard address book synchronization endpoint | `api/src/modules/contacts/carddavserver.ts` |
+| 204 | **JMAP Protocol Server (RFC 8620/8621)**| Next-generation JSON Mail Access Protocol endpoint | `api/src/modules/protocols/jmapserver.ts` |
+| 205 | **POP3 Protocol Bridge (RFC 1939)** | Authenticated POP3 server for legacy desktop mail clients | `api/src/modules/protocols/pop3bridge.ts` |
+| 206 | **Authenticated SMTP Relay (RFC 6409)**| RFC 6409 SMTP submission bridge mapping to D1 queue | `api/src/modules/protocols/smtprelaybridge.ts` |
+| 207 | **GraphQL Mailbox Query Resolver** | Schema and execution resolver for flexible inbox querying | `api/src/modules/protocols/graphqlresolver.ts` |
+| 208 | **Protobuf / gRPC Event Emitter** | High-throughput event serialization for microservice ingestion | `api/src/modules/protocols/grpceventemitter.ts` |
 | 209–220 | **Edge Database & Migrations** | D1 SQLite versioned migrations with rollback, query logger, connection pooling | `api/src/db/` |
 | 221–250 | **Serverless Infrastructure** | Cloudflare R2 bucket lifecycle sync, response compression (gzip), structured error handler, request timeout (30s) | `api/src/middleware/` |
 
@@ -236,14 +236,14 @@ Mailops encompasses a complete 500-point spectrum of features, architectural che
 
 | # | Feature / Check / Optimization | File / Implementation |
 |---|---|---|
-| 251 | **Automated Domain Warmup Engine** | 30-day tiered volume ramping schedule to build sender trust | `api/src/modules/deliverability/domainWarmup.ts` |
-| 252 | **Live DNS-over-HTTPS (DoH) Blacklist Scanner** | Real-time queries to Spamhaus, SpamCop, Barracuda via DoH | `api/src/modules/deliverability/blacklistMonitor.ts` |
-| 253 | **DMARC XML Aggregate Report Parser** | Parses XML reports from Google/Yahoo to compute auth pass % | `api/src/modules/deliverability/dmarcXmlParser.ts` |
-| 254 | **Bounce Classification & Suppression** | Parses SMTP DSN codes (550, 452) and manages suppression list | `api/src/modules/deliverability/bounceClassifier.ts` |
-| 255 | **Sender Reputation & Score Tracker** | Daily composite deliverability scoring (0–100) and health alert | `api/src/modules/deliverability/reputationTracker.ts` |
-| 256 | **Pre-Send Spam Score Calculator** | Evaluates email text against 200+ weighted spam trigger words | `api/src/modules/deliverability/spamScorer.ts` |
-| 257 | **BIMI Brand Logo Validator** | DNS TXT and SVG validator displaying verified brand marks | `api/src/modules/security/bimiVerifier.ts` |
-| 258 | **Outbound Security Header Scorer** | Validates List-Unsubscribe, Return-Path, and MIME compliance | `api/src/modules/security/outboundSecurityScorer.ts` |
+| 251 | **Automated Domain Warmup Engine** | 30-day tiered volume ramping schedule to build sender trust | `api/src/modules/deliverability/domainwarmup.ts` |
+| 252 | **Live DNS-over-HTTPS (DoH) Blacklist Scanner** | Real-time queries to Spamhaus, SpamCop, Barracuda via DoH | `api/src/modules/deliverability/blacklistmonitor.ts` |
+| 253 | **DMARC XML Aggregate Report Parser** | Parses XML reports from Google/Yahoo to compute auth pass % | `api/src/modules/deliverability/dmarcxmlparser.ts` |
+| 254 | **Bounce Classification & Suppression** | Parses SMTP DSN codes (550, 452) and manages suppression list | `api/src/modules/deliverability/bounceclassifier.ts` |
+| 255 | **Sender Reputation & Score Tracker** | Daily composite deliverability scoring (0–100) and health alert | `api/src/modules/deliverability/reputationtracker.ts` |
+| 256 | **Pre-Send Spam Score Calculator** | Evaluates email text against 200+ weighted spam trigger words | `api/src/modules/deliverability/spamscorer.ts` |
+| 257 | **BIMI Brand Logo Validator** | DNS TXT and SVG validator displaying verified brand marks | `api/src/modules/security/bimiverifier.ts` |
+| 258 | **Outbound Security Header Scorer** | Validates List-Unsubscribe, Return-Path, and MIME compliance | `api/src/modules/security/outboundsecurityscorer.ts` |
 | 259–275 | **DNS Auto-Provisioning Suite** | 1-click Cloudflare API record injection for MX, SPF, DKIM, DMARC | `api/src/routes/dns.ts` |
 | 276–300 | **Deliverability Safety Controls** | Rate limiting per destination domain, loop prevention, tracking pixel stripper, signature click redirect proxy | `api/src/modules/` |
 
@@ -254,11 +254,11 @@ Mailops encompasses a complete 500-point spectrum of features, architectural che
 
 | # | Feature / Check / Optimization | File / Implementation |
 |---|---|---|
-| 301 | **Hook-Based Plugin Architecture** | `BEFORE_SEND`, `AFTER_RECEIVE`, `ON_COMPOSE` lifecycle hooks | `api/src/modules/plugins/pluginSystem.ts` |
-| 302 | **Decentralized Plugin Marketplace** | Verified directory with permission validation (`read_emails`, `send`) | `api/src/modules/marketplace/pluginMarketplace.ts` |
+| 301 | **Hook-Based Plugin Architecture** | `BEFORE_SEND`, `AFTER_RECEIVE`, `ON_COMPOSE` lifecycle hooks | `api/src/modules/plugins/pluginsystem.ts` |
+| 302 | **Decentralized Plugin Marketplace** | Verified directory with permission validation (`read_emails`, `send`) | `api/src/modules/marketplace/pluginmarketplace.ts` |
 | 303 | **HMAC-SHA256 Signed Webhooks** | Webhook dispatcher with exponential backoff and replay defense | `api/src/modules/integrations/webhooks.ts` |
-| 304 | **Email-to-Blog Markdown Publisher** | Converts inbound emails to `blog@` into static Markdown feeds | `api/src/modules/publishing/emailToBlog.ts` |
-| 305–320 | **Multi-Domain Control Center** | Single dashboard for 5+ custom domains, health monitoring, and switching | `api/src/modules/domains/multiDomain.ts` |
+| 304 | **Email-to-Blog Markdown Publisher** | Converts inbound emails to `blog@` into static Markdown feeds | `api/src/modules/publishing/emailtoblog.ts` |
+| 305–320 | **Multi-Domain Control Center** | Single dashboard for 5+ custom domains, health monitoring, and switching | `api/src/modules/domains/multidomain.ts` |
 | 321–350 | **API Extensibility & Tooling** | Versioned REST API (`/api/v1/`), CSRF double-submit token middleware, input validation middleware | `api/src/middleware/` |
 
 </details>
@@ -268,16 +268,16 @@ Mailops encompasses a complete 500-point spectrum of features, architectural che
 
 | # | Feature / Check / Optimization | File / Implementation |
 |---|---|---|
-| 351 | **Fluid Glassmorphism UI** | Multi-layered backdrop blur, traffic light window controls | `web/src/App.tsx` |
-| 352 | **Split-Pane Inbox & Live Compose** | Dual-pane reading view, real-time DLP checks, quick TL;DR pill | `web/src/Inbox.tsx` |
+| 351 | **Fluid Glassmorphism UI** | Multi-layered backdrop blur, traffic light window controls | `web/src/app.tsx` |
+| 352 | **Split-Pane Inbox & Live Compose** | Dual-pane reading view, real-time DLP checks, quick TL;DR pill | `web/src/inbox.tsx` |
 | 353 | **Native macOS Electron Shell** | Standalone desktop app with native under-window vibrancy | `desktop/main.js` |
 | 354 | **macOS Hardened Entitlements Plist**| Hardened runtime plist for Apple Gatekeeper compliance | `desktop/entitlements.mac.plist` |
 | 355 | **Electron DMG Package Builder** | DMG installer layout for Apple Silicon (arm64) & Intel (x64) | `electron-builder.json` |
-| 356 | **ReDoS-Safe Search Highlighter** | Index-based substring matching with zero regular expression risk | `web/src/components/ui/SearchHighlighter.tsx` |
-| 357 | **XSS-Sanitized Zen Reading Mode** | Fullscreen focus reading mode with script-sanitizing parser | `web/src/components/ui/ZenReadingMode.tsx` |
-| 358 | **Virtual Scrolling Engine** | Virtualized list rendering for 10,000+ emails with zero lag | `web/src/components/ui/VirtualScroller.tsx` |
-| 359 | **Shimmer Skeleton Loading UI** | CSS-animated placeholder shimmer preventing layout shifts | `web/src/components/ui/SkeletonLoader.tsx` |
-| 360 | **Keyboard Shortcuts Modal (Cmd + /)**| Cheatsheet modal with Superhuman-style VIM shortcut mappings | `web/src/components/ui/KeyboardShortcutsModal.tsx` |
+| 356 | **ReDoS-Safe Search Highlighter** | Index-based substring matching with zero regular expression risk | `web/src/components/ui/searchhighlighter.tsx` |
+| 357 | **XSS-Sanitized Zen Reading Mode** | Fullscreen focus reading mode with script-sanitizing parser | `web/src/components/ui/zenreadingmode.tsx` |
+| 358 | **Virtual Scrolling Engine** | Virtualized list rendering for 10,000+ emails with zero lag | `web/src/components/ui/virtualscroller.tsx` |
+| 359 | **Shimmer Skeleton Loading UI** | CSS-animated placeholder shimmer preventing layout shifts | `web/src/components/ui/skeletonloader.tsx` |
+| 360 | **Keyboard Shortcuts Modal (Cmd + /)**| Cheatsheet modal with Superhuman-style VIM shortcut mappings | `web/src/components/ui/keyboardshortcutsmodal.tsx` |
 | 361–380 | **Adaptive Multi-Device Controls** | Mobile bottom tab bar, iPad split view, swipe touch gestures, right-click context menus, hover preview popovers | `web/src/components/ui/` |
 | 381–400 | **Micro-Interactions & Styling** | Web Audio synthesizer sound effects, tab unread badge counter, initial-based SVG avatar generator, floating undo toasts | `web/src/utils/` |
 
@@ -288,11 +288,11 @@ Mailops encompasses a complete 500-point spectrum of features, architectural che
 
 | # | Feature / Check / Optimization | File / Implementation |
 |---|---|---|
-| 401 | **PDF Stream Text Extractor** | Decodes binary PDF text blocks (`BT...ET`) and metadata | `api/src/modules/media/pdfAnnotator.ts` |
-| 402 | **Interactive CSV & Spreadsheet Table**| Zero-dependency CSV/TSV parser converting files to data tables | `api/src/modules/media/csvTableRenderer.ts` |
-| 403 | **Direct R2 Multipart Large-File Send**| Chunked direct-to-R2 upload sessions for 500MB+ attachments | `api/src/modules/media/r2MultipartUploader.ts` |
-| 404 | **EML / RFC 822 Raw Exporter** | Generates raw unparsed `.eml` download blobs from MIME streams | `api/src/modules/customization/emlEngine.ts` |
-| 405 | **Attachment Content Indexer** | In-browser preview and full-text search across attached files | `api/src/modules/customization/attachmentIndexer.ts` |
+| 401 | **PDF Stream Text Extractor** | Decodes binary PDF text blocks (`BT...ET`) and metadata | `api/src/modules/media/pdfannotator.ts` |
+| 402 | **Interactive CSV & Spreadsheet Table**| Zero-dependency CSV/TSV parser converting files to data tables | `api/src/modules/media/csvtablerenderer.ts` |
+| 403 | **Direct R2 Multipart Large-File Send**| Chunked direct-to-R2 upload sessions for 500MB+ attachments | `api/src/modules/media/r2multipartuploader.ts` |
+| 404 | **EML / RFC 822 Raw Exporter** | Generates raw unparsed `.eml` download blobs from MIME streams | `api/src/modules/customization/emlengine.ts` |
+| 405 | **Attachment Content Indexer** | In-browser preview and full-text search across attached files | `api/src/modules/customization/attachmentindexer.ts` |
 | 406–420 | **Media Optimization** | Inline image thumbnail extraction, magic byte validation, tracking pixel stripping | `api/src/modules/` |
 | 421–450 | **Storage & Lifecycle** | R2 cold storage retention policies, SHA-256 snapshot checksums, quota trackers | `api/src/modules/backup/` |
 
@@ -303,9 +303,9 @@ Mailops encompasses a complete 500-point spectrum of features, architectural che
 
 | # | Feature / Check / Optimization | File / Implementation |
 |---|---|---|
-| 451 | **Free Subdomain & Handle Dispenser** | 1-click free handles (`you@mailops.me`, `is-a.dev` integration) | `api/src/modules/domains/freeSubdomains.ts` |
-| 452 | **Live Stripe Subscription Engine** | Native REST client for checkout sessions & HMAC webhook verification | `api/src/modules/saas/stripeBilling.ts` |
-| 453 | **White-Label Multi-Tenant Engine** | Tenant isolation, custom domain branding, and custom CSS injection | `api/src/modules/saas/whiteLabel.ts` |
+| 451 | **Free Subdomain & Handle Dispenser** | 1-click free handles (`you@mailops.me`, `is-a.dev` integration) | `api/src/modules/domains/freesubdomains.ts` |
+| 452 | **Live Stripe Subscription Engine** | Native REST client for checkout sessions & HMAC webhook verification | `api/src/modules/saas/stripebilling.ts` |
+| 453 | **White-Label Multi-Tenant Engine** | Tenant isolation, custom domain branding, and custom CSS injection | `api/src/modules/saas/whitelabel.ts` |
 | 454 | **Hardened Production Dockerfile** | Multi-stage build running under unprivileged `USER node` with healthchecks | `Dockerfile` |
 | 455 | **One-Click Docker Compose** | Single command deployment with local SQLite volume persistence | `docker-compose.yml` |
 | 456–480 | **Enterprise Organization Controls** | Shared inbox RBAC, admin-enforced signatures, SOC 2 compliance reports, IP allowlisting | `api/src/modules/` |
